@@ -11,6 +11,7 @@ import { page, adSlot, breadcrumbs, breadcrumbSchema, esc, icon, SITE } from './
 import { ARTICLES } from './articles.js';
 import { POSTS } from './blog.js';
 import { fmt, approx, ordinal, slugify, flagOf, metaClip } from './util.js';
+import { locatorMap } from './locatormap.js';
 
 const GAME_SCREEN_HEIGHT_NOTE =
   'Thirty questions a round, or survive as long as you can on Expert.';
@@ -2161,6 +2162,8 @@ export function countryPage(country, countries, details = {}, comparisons = []) 
     <div class="fact"><dt>Highest point</dt><dd>${detail.highest ? `${esc(detail.highest.name)}<br><small class="muted">${fmt(detail.highest.m)} m</small>` : '—'}</dd></div>
     <div class="fact"><dt>Land borders</dt><dd>${neighbours.length}</dd></div>
   </dl>
+
+  ${locatorMap(country, detail.region || country.continent)}
 
   <div class="article">
     <h2>${esc(country.name)}: things worth knowing</h2>

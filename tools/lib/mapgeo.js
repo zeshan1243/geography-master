@@ -19,7 +19,7 @@ import { ROOT } from './layout.js';
 const round = (n) => Math.round(n * 100) / 100;
 
 /** Decodes a path into its subpaths as arrays of absolute points. */
-function subpaths(d) {
+export function subpaths(d) {
   const tokens = d.match(/[mz]|-?\d*\.?\d+(?:e-?\d+)?/gi) || [];
   const out = [];
   let current = [];

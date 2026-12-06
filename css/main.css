@@ -841,3 +841,62 @@ tbody tr:hover { background: var(--surface-secondary); }
 
 .breadcrumbs a { color: var(--text-secondary); }
 .breadcrumbs span { margin: 0 6px; }
+
+/* --- Country locator map ------------------------------------------------- */
+/* Inline SVG generated at build time by tools/lib/locatormap.js.
+   Sea stays darker-or-bluer than land in both themes, so the map reads
+   the right way round. */
+.locator-map {
+  --map-sea: #dbeafe;
+  --map-land: #ffffff;
+  margin: 24px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .locator-map {
+    --map-sea: #0b1324;
+    --map-land: #334155;
+  }
+}
+
+:root[data-theme="dark"] .locator-map {
+  --map-sea: #0b1324;
+  --map-land: #334155;
+}
+
+.locator-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.locator-map .lm-sea { fill: var(--map-sea); }
+
+.locator-map .lm-land {
+  fill: var(--map-land);
+  stroke: var(--text-secondary);
+  stroke-width: 0.5;
+  stroke-linejoin: round;
+}
+
+.locator-map .lm-target {
+  fill: var(--primary);
+  stroke: var(--primary);
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+
+.locator-map .lm-marker {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2.5;
+}
+
+.locator-map figcaption {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-align: center;
+}

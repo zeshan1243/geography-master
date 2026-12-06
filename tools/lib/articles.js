@@ -876,5 +876,439 @@ export const ARTICLES = [
 
 <p>The <a href="/game/coldest-asian-countries">coldest Asian countries</a> and <a href="/game/hottest-european-countries">hottest European countries</a> quizzes use real average-temperature data in exactly this ranked form — type the country for each temperature row, continentality and elevation included, no multiple choice and no clock.</p>
 `
+  },
+
+  {
+    slug: "how-to-learn-world-capitals",
+    title: "How to learn every capital city in the world",
+    metaTitle: "How to Learn Every Capital City in the World",
+    description:
+      "A practical guide to learning the world's capitals: the best order to study, memory techniques, the classic trick questions and how to practise.",
+    updated: '6 December 2026',
+    summary:
+      "Why capitals are harder to learn than countries, a sensible order to study them in, memory techniques that stick, the traps that catch almost everyone, and a spaced-repetition routine to make it permanent.",
+    body: `
+<p>Most people can name far more countries than capitals. Ask a room full of adults for the capital of France and every hand goes up; ask for the capital of Kyrgyzstan, Burkina Faso or Australia and the room goes quiet, or worse, confidently says Sydney. Capitals are a different kind of knowledge from countries, and they reward a different way of learning.</p>
+<p>This guide sets out why capitals are hard, an order for learning them that keeps you from drowning, a handful of memory techniques that actually stick, the traps that catch almost everyone, and a simple practice routine for making the whole list permanent.</p>
+<h2>Why capitals are harder than countries</h2>
+<p>A country comes with plenty of hooks. You see its shape on maps, hear its name in the news, cheer or boo its football team, and perhaps eat its food. A capital is usually just a word attached to that country, with no picture behind it. Unless you have been there or follow its politics, the name of Ouagadougou or Bishkek has nothing to hold on to.</p>
+<p>There is also the problem of competition. Your brain already holds a famous city for many countries, and that city is often not the capital. Sydney is better known than Canberra, Istanbul than Ankara, and Lagos than Abuja. When a quiz asks for the capital, the famous name arrives first and has to be pushed aside. That is why capital mistakes tend to be confident mistakes rather than blanks.</p>
+<p>Finally, there are a lot of them. Roughly 195 sovereign states means roughly 195 pairs, plus a few countries with more than one capital. Trying to absorb that as a single alphabetical list is the slowest possible approach.</p>
+<h2>An effective learning order</h2>
+<p>Two principles do most of the work: learn by region, and learn the easy ones first within each region.</p>
+<p>Region matters because neighbours help each other. If you learn the capitals of Central Asia together, you will notice that Kazakhstan, Uzbekistan, Kyrgyzstan, Tajikistan and Turkmenistan form a block, and you can hold Astana, Tashkent, Bishkek, Dushanbe and Ashgabat as a set rather than five unrelated facts. A sensible sequence is Europe, then South America, then the rest of the Americas, then Asia, Africa and Oceania, though you can start wherever you already have the most knowledge. Our <a href="/lists/countries-and-capitals">full list of countries and capitals</a> is grouped so you can work through one region at a time.</p>
+<p>Within each region, start with the pairs you half-know already (Madrid, Rome, Buenos Aires, Cairo) and bank them quickly. Early wins matter: they give you a scaffold, and they make the remaining unknowns feel like a manageable short list rather than an endless one. Then add the medium pairs, and leave the genuinely obscure ones (Ngerulmud in Palau, Funafuti in Tuvalu) for last, when you already have a mental map to slot them into.</p>
+<p>Aim for small batches. Eight to ten new pairs in a session is plenty. It is better to know 40 capitals solidly after a week than to have glanced at 195.</p>
+<h2>Memory techniques that work</h2>
+<p><strong>Link the capital to something you already know about the country.</strong> Washington, D.C. is named after the first US president; Bogotá, Lima and Santiago are all colonial cities with Spanish names that fit their Spanish-speaking countries. Some links are historical: Brasília was built in the 1950s as a deliberately new, planned capital, which is why it sounds like a modern coinage of the country's name.</p>
+<p><strong>Use sound-alikes and silly images.</strong> These are personal, and the sillier the better. Some people remember Bishkek, capital of Kyrgyzstan, as a "bish-bash cake" being served at a party, or Tbilisi in Georgia as "Tibby lies easy". It does not matter whether a hook makes sense to anyone else, only that it is vivid enough for you to retrieve it.</p>
+<p><strong>Anchor capitals to the map.</strong> Knowing where a capital sits inside its country turns a word into a place. Cairo sits where the Nile delta begins, Moscow lies deep in the west of Russia rather than in the middle, and Khartoum lies where the Blue and White Nile meet. Seeing the city as a dot on a shape gives you a second route to the answer when the name alone fails. If the country shapes themselves are still shaky, our guide on <a href="/guides/how-to-memorise-every-country">how to memorise every country</a> covers that first step.</p>
+<p><strong>Learn confusable pairs side by side.</strong> Slovakia's capital is Bratislava and Slovenia's is Ljubljana; Niger's is Niamey while Nigeria's is Abuja; Austria has Vienna and Australia has Canberra. Studying the twins together, and noticing the difference, prevents the cross-wiring that happens when you learn them weeks apart.</p>
+<h2>The classic traps: when the capital is not the obvious city</h2>
+<p>A large share of wrong answers come from a small number of countries whose capital is not their biggest or most famous city. Many of these were chosen as compromises or built from scratch, a story told in more depth in our guide to <a href="/guides/why-capitals-move">why capitals move</a>.</p>
+<ul>
+<li><a href="/countries/australia">Australia</a>: Canberra, a planned city chosen partly to settle the rivalry between Sydney and Melbourne. Parliament moved there in 1927.</li>
+<li>Canada: Ottawa, not Toronto or Montreal. It was chosen in the 1850s, partly because it sat between English- and French-speaking Canada.</li>
+<li>Brazil: Brasília, which replaced Rio de Janeiro in 1960. São Paulo is far larger.</li>
+<li>Turkey: Ankara, made capital in 1923 by the new republic. Istanbul remains the largest city.</li>
+<li>Nigeria: Abuja, which officially replaced Lagos in 1991.</li>
+<li>Switzerland: Bern, which Swiss law calls the "federal city" rather than formally the capital. Zurich and Geneva are better known abroad.</li>
+<li>New Zealand: Wellington, which took over from Auckland in 1865.</li>
+<li>Tanzania: Dodoma, designated in the 1970s, although government moved there slowly and Dar es Salaam is still the main city.</li>
+<li><a href="/countries/myanmar">Myanmar</a>: Naypyidaw, a new capital to which the government moved from Yangon in the mid-2000s.</li>
+<li>Ivory Coast: Yamoussoukro has been the official capital since 1983, while Abidjan remains the economic centre.</li>
+<li><a href="/countries/sri-lanka">Sri Lanka</a>: Sri Jayawardenepura Kotte is the official, legislative capital, while neighbouring Colombo is the commercial capital and largest city.</li>
+</ul>
+<p>Other common slips include Morocco (Rabat, not Casablanca), Vietnam (Hanoi, not Ho Chi Minh City), Pakistan (Islamabad, not Karachi), Kazakhstan (Astana, not Almaty) and Belize (Belmopan, not Belize City).</p>
+<p>Then there are countries with more than one capital. <a href="/countries/south-africa">South Africa</a> divides the job three ways: Pretoria is the executive capital, Cape Town the legislative capital and Bloemfontein the judicial capital. Bolivia splits its functions between Sucre, the constitutional capital, and La Paz, the seat of government. The Netherlands names Amsterdam as its capital while government sits in The Hague. Quizzes differ on which answer they accept, so it pays to know all of them; our article on <a href="/blog/countries-with-more-than-one-capital">countries with more than one capital</a> covers the full set.</p>
+<h2>Free points: capitals that share a name with their country</h2>
+<p>At the other extreme are capitals you can answer almost by repeating the question. These are worth learning deliberately, because people often overthink them and assume there must be a trick.</p>
+<ul>
+<li>Kuwait: Kuwait City</li>
+<li>Luxembourg: Luxembourg (the city)</li>
+<li>Mexico: Mexico City</li>
+<li>Panama: Panama City</li>
+<li>Guatemala: Guatemala City</li>
+<li>Djibouti: Djibouti (the city)</li>
+<li>San Marino: San Marino (the city)</li>
+<li>Singapore, Monaco and Vatican City: city-states, where the country and the city are effectively the same place</li>
+</ul>
+<p>A second group nearly shares a name, which makes them easy once you spot the pattern: Tunisia and Tunis, Algeria and Algiers, Brazil and Brasília, Guinea-Bissau and Bissau, Andorra and Andorra la Vella, São Tomé and Príncipe and São Tomé. Monaco is worth a note of its own: Monte Carlo is its famous district, not its capital.</p>
+<h2>How to practise with spaced repetition</h2>
+<p>The single most reliable finding in memory research is that testing yourself beats rereading, and that spreading tests out over time beats cramming. Spaced repetition combines both. Each time you recall a pair correctly, you wait longer before seeing it again; each time you miss it, it comes back soon.</p>
+<p>A paper version works perfectly well. Write each country on one side of a card and its capital on the other, and keep three boxes. New cards and missed cards go in box one, which you review daily. A card you get right moves to box two, reviewed every few days, and then to box three, reviewed weekly. A miss sends any card back to box one. Within a couple of weeks your effort concentrates almost entirely on the pairs you actually struggle with.</p>
+<p>Practise in both directions. Recalling "Peru, capital?" and recalling "Lima, country?" are different skills, and the second often exposes pairs you only recognise rather than know. Mixing up the order matters too: if you always go through Europe alphabetically, you may be remembering the sequence rather than the facts.</p>
+<p>Keep sessions short, ten minutes is enough, and keep a list of the pairs you miss more than twice. Those are the ones that deserve a sound-alike, a map anchor or a side-by-side comparison with their look-alike neighbour. Our <a href="/practice">practice page</a> is built around exactly this idea of returning to your weak spots.</p>
+<h2>Put it into practice</h2>
+<p>When you are ready to test yourself, start with the <a href="/game/capital-quiz">capital quiz</a>, which gives you a country and asks for its capital, then switch to the <a href="/game/reverse-capital-quiz">reverse capital quiz</a> to check you can go the other way. Note the ones that trip you up, put them back in box one, and try again tomorrow.</p>
+`
+  },
+
+  {
+    slug: "longest-rivers-in-the-world",
+    title: "The longest rivers in the world, and why the ranking is disputed",
+    metaTitle: "The Longest Rivers in the World Explained",
+    description:
+      "The world's longest rivers, the countries they cross, and why the Nile versus Amazon question has no settled answer. Plus discharge, basins and borders.",
+    updated: '6 December 2026',
+    summary:
+      "The world's longest rivers with approximate lengths and the countries they flow through, why measuring a river is harder than it sounds, and how length differs from discharge, basin size and depth.",
+    body: `
+<p>Ask which is the longest river in the world and you will usually be told the Nile, at about 6,650 km. Ask a Brazilian geographer and you may be told the Amazon. Both answers can be defended, which says less about the rivers than about how surprisingly hard it is to measure one.</p>
+<p>This guide explains why the question has no settled answer, runs through the world's longest rivers and the countries they cross, separates length from the other ways of judging a river's size, and looks at why rivers make awkward borders. All figures are approximate; different sources give different numbers, sometimes by hundreds of kilometres.</p>
+<h2>Why "longest" has no settled answer</h2>
+<p>Measuring a river sounds simple: start at the source, follow the water to the sea. Each part of that sentence hides a decision.</p>
+<p><strong>Where does a river start?</strong> A big river is fed by thousands of streams. The usual convention is to trace the longest continuous line of water back to its most distant headwater, but that headwater can be hard to identify. For the Nile, the most distant source lies somewhere in the hills of Rwanda or Burundi, feeding the Kagera River, which flows into Lake Victoria; explorers and surveyors have disagreed over exactly which trickle counts. For the Amazon, studies have pointed to different streams high in the Peruvian Andes, and moving the source from one to another changes the total by tens of kilometres or more.</p>
+<p><strong>Where does it end?</strong> The Amazon does not have a tidy mouth. It reaches the Atlantic through a vast, braided estuary around Marajó Island, and one of the outlets, the Pará River, is connected to the main river through narrow channels. Count the Pará and the Amazon grows considerably; leave it out and it shrinks. A widely reported Brazilian study in 2007 used a southern source and the longer route to the sea and put the Amazon at close to 7,000 km, ahead of the Nile. Many reference works have not adopted that figure.</p>
+<p><strong>Rivers change.</strong> Meandering rivers cut new channels, abandon old loops and shift their deltas from year to year. Reservoirs behind dams, such as Lake Nasser on the Nile, also alter the path water follows.</p>
+<p><strong>Scale matters.</strong> Measure a river from a coarse map and you smooth out its bends; measure it from detailed satellite imagery and every wiggle adds length. This is the same problem that makes coastlines notoriously hard to measure. Two careful teams using different resolutions will produce different numbers, and neither is wrong.</p>
+<p>The honest summary is that the Nile and the Amazon are both roughly 6,400 to 7,000 km long, depending on method, and that their ranking depends on choices rather than discoveries.</p>
+<h2>The world's longest rivers</h2>
+<p>The list below follows the order most commonly given in reference sources. Where a river system is measured along more than one named river, both names are given.</p>
+<ul>
+<li><strong>Nile</strong>, about 6,650 km. The White Nile flows from the Lake Victoria region through Uganda and South Sudan; the Blue Nile rises at Lake Tana in Ethiopia. They meet at Khartoum in Sudan, and the combined river flows north through <a href="/countries/egypt">Egypt</a> to the Mediterranean. Its basin touches 11 countries.</li>
+<li><strong>Amazon</strong>, about 6,400 km by the conventional measure. It rises in <a href="/countries/peru">Peru</a>, briefly touches Colombia and crosses <a href="/countries/brazil">Brazil</a> to the Atlantic. Its basin also extends into Bolivia, Ecuador and Venezuela, among others.</li>
+<li><strong>Yangtze</strong>, about 6,300 km, the longest river entirely within one country. It runs from the Tibetan Plateau across <a href="/countries/china">China</a> to the sea at Shanghai and passes the Three Gorges Dam.</li>
+<li><strong>Mississippi–Missouri</strong>, roughly 6,000 to 6,300 km depending on how the system is defined. Measured from the headwaters of the Missouri in Montana, it is the longest system in North America, flowing through the <a href="/countries/united-states">United States</a> to the Gulf of Mexico.</li>
+<li><strong>Yenisei–Angara–Selenga</strong>, about 5,500 km. Its headwaters are in Mongolia; the system passes through Lake Baikal and then flows north across Siberia in <a href="/countries/russia">Russia</a> to the Arctic Ocean.</li>
+<li><strong>Yellow River</strong> (Huang He), about 5,450 km, entirely in China. Its yellowish colour comes from the fine silt it carries, and its devastating floods earned it the nickname "China's Sorrow".</li>
+<li><strong>Ob–Irtysh</strong>, about 5,400 km. The Irtysh rises in the Altai mountains of China, crosses <a href="/countries/kazakhstan">Kazakhstan</a> and joins the Ob in Russia before reaching the Arctic.</li>
+<li><strong>Paraná</strong>, about 4,900 km including the Río de la Plata. It flows from Brazil, forms part of the border with <a href="/countries/paraguay">Paraguay</a> and runs through Argentina.</li>
+<li><strong>Congo</strong>, about 4,700 km. It sweeps in a great arc through <a href="/countries/dr-congo">DR Congo</a>, forming part of the border with the Republic of the Congo, and crosses the equator twice.</li>
+<li><strong>Amur</strong>, about 4,400 km including its headwater the Argun. For much of its course it forms the border between Russia and China.</li>
+<li><strong>Lena</strong>, about 4,400 km, entirely in Russia, flowing north through eastern Siberia to the Laptev Sea.</li>
+<li><strong>Mekong</strong>, roughly 4,350 to 4,900 km, with estimates varying more than most. It rises in China and then flows through or along Myanmar, Laos, Thailand, Cambodia and Vietnam.</li>
+</ul>
+<h2>Length, discharge and basin size</h2>
+<p>Length is only one way of describing a river, and it is not the most important one for anyone who lives beside it.</p>
+<p><strong>Discharge</strong> is the volume of water a river carries past a point each second. By this measure the Amazon is in a league of its own, averaging roughly 200,000 cubic metres per second at its mouth. That is more than the next several largest rivers combined, and something like a fifth of all the fresh water that rivers deliver to the oceans. The Congo comes a distant second, at roughly 40,000 cubic metres per second. The Nile, despite its length, carries only a tiny fraction of that, because much of its course runs through desert where it gains no water and loses a great deal to evaporation and irrigation.</p>
+<p><strong>Basin size</strong>, the total area that drains into a river, again puts the Amazon first, at about 7 million square kilometres, an area not far short of Australia. The Congo basin is second, at roughly 4 million square kilometres.</p>
+<p><strong>Depth</strong> is a less common measure but a striking one. The lower Congo is generally considered the deepest river in the world, with soundings of more than 200 metres in places where it squeezes through rocky gorges. That depth helps explain why it hosts fish species found nowhere else: the fast, deep channels split populations apart.</p>
+<p>So a fair summary is that the Nile and Amazon contest the title for length, while the Amazon wins easily on water and area, and the Congo holds the record for depth.</p>
+<h2>Rivers as borders, and why they cause disputes</h2>
+<p>Rivers look like perfect borders: obvious on the ground, easy to draw on a map, hard to cross. Many treaties have used them for exactly that reason, as our article on <a href="/blog/how-borders-get-drawn">how borders get drawn</a> explains. In practice they create problems of their own.</p>
+<p>The first is deciding where in the river the line runs. Is it the bank, the midpoint between the banks, or the deepest navigable channel, known as the thalweg? Each choice hands different islands and different stretches of water to each side. The second problem is that rivers move. When the Rio Grande shifted course in the 19th century, a patch of land called El Chamizal ended up on the other side of the river, and the United States and Mexico argued over it for about a century before settling the matter in 1963.</p>
+<p>The Amur and its tributary the Ussuri show how serious this can become. Ownership of islands in the Ussuri was at the centre of armed clashes between the Soviet Union and China in 1969. The two countries eventually settled their river boundary through agreements in the 1990s and 2000s. The Shatt al-Arab waterway, where the Tigris and Euphrates meet before reaching the Gulf, was a long-running source of tension between Iran and Iraq for similar reasons. For more odd results of using water as a frontier, see <a href="/blog/the-worlds-strangest-borders">the world's strangest borders</a>.</p>
+<p>Water itself is a further source of friction. Countries upstream can build dams that change how much water reaches countries downstream, which is why large dam projects on the Nile and the Mekong have prompted years of negotiation between neighbours.</p>
+<h2>Rivers that cross the most countries</h2>
+<p>The record for the most countries along a single river belongs to the Danube, which flows about 2,850 km from Germany's Black Forest to the Black Sea. It passes through or along ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. It also runs through four capital cities, Vienna, Bratislava, Budapest and Belgrade, more than any other river. Its wider basin reaches into around 19 countries.</p>
+<p>The Nile basin covers 11 countries, though the main river itself flows through fewer. The Niger runs through Guinea, Mali, Niger and Nigeria and forms part of the border of Benin, while the Mekong touches six countries. Counts like these vary slightly depending on whether a river that only forms a short stretch of border is said to flow "through" a country.</p>
+<h2>Test what you have learned</h2>
+<p>Many of the rivers in this guide double as borders, so a good way to fix their geography in your memory is the <a href="/game/border-quiz">border quiz</a>, which asks you to work out which countries sit next to each other.</p>
+`
+  },
+
+  {
+    slug: "tectonic-plates-and-the-ring-of-fire",
+    title: "Tectonic plates and the Ring of Fire: how moving rock shapes countries",
+    metaTitle: "Tectonic Plates and the Ring of Fire Explained",
+    description:
+      "How tectonic plates build mountains, islands and rift lakes, which countries sit on the Ring of Fire, and why some regions stay quiet.",
+    updated: '6 December 2026',
+    summary:
+      "A guide to the plates beneath our feet: how divergent, convergent and transform boundaries shape countries, why the Pacific Ring of Fire is so active and why places like Australia are calm.",
+    body: `
+<p>Look at a map of where earthquakes happen and a strange pattern appears: they are not scattered at random but drawn in long, thin lines, as if someone had traced the world with a pencil. Those lines are the edges of tectonic plates, the slabs of rigid rock that make up Earth's outer shell. Where plates meet, the ground shakes, volcanoes erupt and mountains rise. Where they don't, life is geologically quiet.</p>
+<p>That simple fact explains a surprising amount of world geography: why Japan and Chile build their cities to sway, why Iceland is growing, why Nepal sits beneath the world's highest mountains and why a farmer in central Australia is unlikely ever to feel a serious earthquake.</p>
+
+<h2>The plates that make up the planet</h2>
+<p>Earth's outer layer, the lithosphere, is broken into a handful of very large plates and a larger number of small ones. Geologists usually count seven or eight major plates: the <strong>Pacific</strong>, <strong>North American</strong>, <strong>South American</strong>, <strong>Eurasian</strong>, <strong>African</strong>, <strong>Antarctic</strong> and <strong>Indo-Australian</strong> plates, with the last often split into separate Indian and Australian plates. Smaller but important ones include the Nazca, Cocos, Caribbean, Arabian, Philippine Sea and Juan de Fuca plates. Exact counts vary, because some boundaries are blurred zones rather than sharp lines.</p>
+<p>The plates ride on hotter, softer rock beneath and move a few centimetres a year, roughly the speed at which your fingernails grow. That sounds trivial, but over ten million years a few centimetres a year adds up to hundreds of kilometres. Plates do not respect national borders: the Pacific plate carries part of California, most of New Zealand's South Island west of the Alpine Fault belongs to a different plate from the east, and Japan sits on the junction of four.</p>
+
+<h2>Divergent boundaries: where plates pull apart</h2>
+<p>At a divergent boundary, two plates move away from each other and molten rock rises to fill the gap, creating new crust. Most of these boundaries lie on the ocean floor as mid-ocean ridges, a chain of underwater mountains that runs around the globe for tens of thousands of kilometres.</p>
+<p>The best-known is the <strong>Mid-Atlantic Ridge</strong>, where the North American and Eurasian plates separate in the north and the South American and African plates in the south, at roughly two to three centimetres a year. The Atlantic is literally getting wider. Usually the ridge is hidden under kilometres of water, but in <a href="/countries/iceland">Iceland</a> it comes ashore. Iceland exists because the ridge there also sits over a hotspot, an unusually hot plume of mantle that has piled up enough lava to build an island. At Thingvellir you can walk along a rift valley between the two plates, and the country's frequent eruptions, such as the series on the Reykjanes Peninsula that began in 2021, are new crust being made.</p>
+<p>Divergence can also happen on land. The <strong>East African Rift</strong> is a continent in the early stages of splitting apart, with the Somali plate slowly separating from the rest of Africa. It runs from the Afar region of Ethiopia south through <a href="/countries/kenya">Kenya</a>, Tanzania and beyond, and its valleys are lined with volcanoes such as Kilimanjaro and Ol Doinyo Lengai. Water collects in the long, deep troughs: Lake Tanganyika, at about 1,470 metres deep, is the second-deepest lake in the world, and Lake Malawi is another rift lake. In many millions of years, the sea may flood the rift and turn East Africa into a separate landmass.</p>
+
+<h2>Convergent boundaries: subduction and collision</h2>
+<p>Where plates move towards each other, something has to give. What happens depends on the kind of crust involved. Oceanic crust is denser than continental crust, so when the two meet, the ocean plate bends and dives underneath. This is <strong>subduction</strong>, and it produces the most violent geology on Earth.</p>
+<p>Along the west coast of South America, the Nazca plate is sinking beneath the South American plate. The result is a deep ocean trench offshore, the Peru-Chile (or Atacama) Trench, and the <strong>Andes</strong> on land, the longest continental mountain range in the world. As the sinking plate descends, water released from it lowers the melting point of the rock above, producing magma that feeds volcanoes all along <a href="/countries/chile">Chile</a>, <a href="/countries/peru">Peru</a> and <a href="/countries/ecuador">Ecuador</a>.</p>
+<p><a href="/countries/japan">Japan</a> is a more complicated case. The Pacific plate subducts beneath northern Japan along the Japan Trench, while the Philippine Sea plate subducts beneath the south-west. The country owes its mountains, its hot springs, Mount Fuji and its earthquakes to these converging slabs. The deepest point in any ocean, the Challenger Deep in the Mariana Trench, at roughly 10,900 metres, also marks a subduction zone, where the Pacific plate dives beneath the Mariana plate.</p>
+<p>When two continents collide, neither sinks easily, so the crust crumples and thickens instead. The <strong>Himalaya</strong> formed this way: the Indian plate began colliding with Eurasia around 50 million years ago and is still pushing north by a few centimetres a year. The collision raised the Tibetan Plateau and the world's highest peaks along the border of <a href="/countries/nepal">Nepal</a> and China, including Everest at about 8,849 metres. The Himalaya are still rising, and the same squeeze makes the region prone to deadly earthquakes, such as the one that struck Nepal in 2015.</p>
+
+<h2>Transform boundaries: plates sliding past each other</h2>
+<p>At a transform boundary, plates grind sideways past one another. No crust is created or destroyed, and there is usually little volcanic activity, but the plates do not slide smoothly. They lock together, strain builds for decades or centuries, and then they slip suddenly in an earthquake.</p>
+<p>The <strong>San Andreas Fault</strong> in California is the classic example. The Pacific plate, carrying Los Angeles, is moving north-west relative to the North American plate, carrying San Francisco. The fault runs for roughly 1,200 kilometres, and its rupture in 1906 devastated San Francisco. In <a href="/countries/turkey">Turkey</a>, the <strong>North Anatolian Fault</strong> marks where the Anatolian block is being squeezed westward between the Eurasian and Arabian plates. Through the twentieth century a sequence of large earthquakes moved westward along it, including the 1999 Izmit earthquake, which killed more than 17,000 people. Its counterpart, the East Anatolian Fault, produced the catastrophic earthquakes in southern Turkey and Syria in February 2023.</p>
+
+<h2>The Pacific Ring of Fire</h2>
+<p>The Pacific plate and its smaller neighbours are almost entirely ringed by subduction zones. Trace them on a map and you get a horseshoe roughly 40,000 kilometres long, running up the west coast of the Americas, across the Aleutian Islands, down through Kamchatka, Japan and the <a href="/countries/philippines">Philippines</a>, through Indonesia and Papua New Guinea, and on to <a href="/countries/tonga">Tonga</a> and <a href="/countries/new-zealand">New Zealand</a>. This is the <strong>Ring of Fire</strong>. Commonly quoted figures say it holds about three-quarters of the world's active volcanoes and generates roughly 90 per cent of its earthquakes; the exact percentages depend on how they are counted, but no other belt comes close.</p>
+<p>Countries on the ring include Chile, Peru, Ecuador, Colombia, much of Central America (<a href="/countries/el-salvador">El Salvador</a> has more than 20 volcanoes in a country about the size of Wales), Mexico, the western <a href="/countries/united-states">United States</a> and Canada, Russia's Far East, Japan, the Philippines, Indonesia, Papua New Guinea, Tonga and New Zealand.</p>
+<p><a href="/countries/indonesia">Indonesia</a> has more active volcanoes than any other country, around 130 by most counts. The reason is the long Sunda Arc, where the Indo-Australian plate subducts beneath the Sunda plate along a front thousands of kilometres long, with further subduction and collision in the east. Sumatra, Java, Bali and the Lesser Sunda Islands are essentially a chain of volcanoes. Two of history's great eruptions happened here: Tambora in 1815, the largest eruption in recorded history, which cooled the global climate and caused the "year without a summer" in 1816; and Krakatau in 1883, whose explosion was heard thousands of kilometres away.</p>
+
+<h2>Why some places are quiet</h2>
+<p>Because the action happens at plate edges, the middle of a plate is usually calm. <a href="/countries/australia">Australia</a> is the clearest example: it sits near the centre of the Australian plate, has no active volcanoes on the mainland and very few damaging earthquakes, though it is not entirely immune (a moderate earthquake killed 13 people in Newcastle in 1989). Much of Africa's interior, away from the East African Rift, rests on ancient, stable blocks of crust called cratons that are billions of years old. Northern Europe, including <a href="/countries/finland">Finland</a> and Sweden, sits on the old Baltic Shield; its small earthquakes are mostly caused by the land slowly rising after the weight of Ice Age glaciers was removed, not by plate collisions.</p>
+<p>There are exceptions. Hawaii sits in the middle of the Pacific plate yet is intensely volcanic, because it lies over a hotspot. As the plate moves over the fixed plume, it leaves a trail of progressively older, extinct islands to the north-west.</p>
+
+<h2>Shapes on the map: mountains, islands, trenches and lakes</h2>
+<p>Once you know the boundary types, a lot of physical geography becomes readable. Long, curving chains of volcanic islands such as Japan, the Aleutians and the Lesser Antilles are island arcs built above subduction zones, each with a deep trench on its ocean side. Young, high, steep mountains like the Andes, Alps and Himalaya mark convergence; old, worn-down ranges such as the Appalachians and the Scottish Highlands are the eroded roots of collisions that ended hundreds of millions of years ago. Long, narrow, deep lakes often fill rift valleys, as in East Africa and at Lake Baikal in Russia, the deepest lake on Earth. And isolated volcanic islands in mid-ocean, like Iceland, the Azores or Hawaii, point to ridges or hotspots. The <a href="/guides/oceans-and-seas-explained">oceans and seas</a> themselves owe their outlines to the same slow movements.</p>
+
+<h2>Earthquakes that shaped modern memory</h2>
+<p>The most destructive events tend to happen at subduction zones, where huge areas of fault can slip at once and, if the seabed lurches, set off a tsunami.</p>
+<ul>
+<li><strong>1960, Valdivia, Chile:</strong> the most powerful earthquake ever recorded by instruments, usually given as magnitude 9.5 (estimates range from about 9.4 to 9.6). Its tsunami crossed the Pacific and killed people in Hawaii and Japan.</li>
+<li><strong>2004, Indian Ocean:</strong> a magnitude 9.1 to 9.3 earthquake off northern Sumatra on 26 December generated a tsunami that killed roughly 230,000 people in about 14 countries, with Indonesia's Aceh province hit hardest, followed by Sri Lanka, India and Thailand.</li>
+<li><strong>2011, Tohoku, Japan:</strong> a magnitude 9.0 to 9.1 earthquake on 11 March produced a tsunami that left around 18,000 people dead or missing and caused the Fukushima Daiichi nuclear disaster.</li>
+</ul>
+<p>Death tolls for such events are estimates and differ between sources, but the pattern is consistent: the deadliest earthquakes cluster where plates converge.</p>
+
+<p>Ready to test yourself? See how many Ring of Fire countries you can pin down in the <a href="/game/map-quiz">map quiz</a>, or take on the <a href="/game/ocean-quiz">oceans quiz</a> to learn the waters those plates have shaped.</p>
+`
+  },
+
+  {
+    slug: "equator-tropics-and-polar-circles",
+    title: "The Equator, the tropics and the polar circles explained",
+    metaTitle: "The Equator, Tropics and Polar Circles Explained",
+    description:
+      "What the Equator, the Tropics of Cancer and Capricorn and the polar circles are, why they sit where they do, and which countries they cross.",
+    updated: '6 December 2026',
+    summary:
+      "Why the five main lines of latitude are where they are, which countries the Equator and Arctic Circle cross, and what they mean for seasons, daylight and climate.",
+    body: `
+<p>Most world maps carry a handful of dashed lines that look like decoration: one around the middle, two either side of it and two more near the top and bottom. They are not arbitrary. Each marks a real boundary in how sunlight falls on Earth, and between them they explain why Ecuador has no winter, why Norway gets a night that lasts for weeks and why Australians eat Christmas lunch in the heat.</p>
+<p>The five lines are the Equator, the Tropic of Cancer, the Tropic of Capricorn, the Arctic Circle and the Antarctic Circle. Only the first is fixed by the shape of the planet. The other four depend on a single number: the tilt of Earth's axis.</p>
+
+<h2>The Equator and the tilt that defines everything else</h2>
+<p>The <strong>Equator</strong> is the line of 0 degrees latitude, exactly halfway between the North and South Poles. It is about 40,075 kilometres long, the longest line of latitude, and it divides the planet into the Northern and Southern Hemispheres. Its position comes simply from the fact that Earth spins: it is the circle furthest from the axis of rotation.</p>
+<p>The other lines exist because that axis is tilted, by about <strong>23.4 degrees</strong> relative to the plane of Earth's orbit around the Sun. As Earth travels round the Sun, the tilted axis keeps pointing in roughly the same direction in space. For half the year the Northern Hemisphere leans towards the Sun; for the other half the Southern Hemisphere does. That is the cause of the seasons, and the lines on the map mark the limits of the effect.</p>
+<p>The tilt is not perfectly constant. Over a cycle of about 41,000 years it wobbles between roughly 22.1 and 24.5 degrees. At the moment it is slowly decreasing, so the tropics are creeping towards the Equator and the polar circles towards the poles, by around 15 metres a year. In Mexico, markers placed on the Tropic of Cancer decades ago no longer sit exactly on it.</p>
+
+<h2>Which countries the Equator crosses</h2>
+<p>Travelling eastward from the prime meridian, the Equator passes through:</p>
+<ul>
+<li><strong>Africa:</strong> São Tomé and Príncipe, <a href="/countries/gabon">Gabon</a>, the Republic of the Congo, the Democratic Republic of the Congo, <a href="/countries/uganda">Uganda</a>, <a href="/countries/kenya">Kenya</a> and Somalia</li>
+<li><strong>Indian Ocean:</strong> the <a href="/countries/maldives">Maldives</a>, through its waters rather than its land</li>
+<li><strong>Asia and the Pacific:</strong> <a href="/countries/indonesia">Indonesia</a> and <a href="/countries/kiribati">Kiribati</a></li>
+<li><strong>South America:</strong> <a href="/countries/ecuador">Ecuador</a>, <a href="/countries/colombia">Colombia</a> and <a href="/countries/brazil">Brazil</a></li>
+</ul>
+<p>That makes 13, the usual count. Counts differ because of the ocean stretches. The line touches no land in the Maldives, passing through the channel between two southern atolls, and in Kiribati it crosses the country's waters among scattered islands. Lists that count only land crossings come out at 11; some also add uninhabited territories that lie close to the line. In São Tomé and Príncipe, the Equator crosses the small islet of Rolas, just south of the main island.</p>
+<p>Ecuador takes its name from the line, which passes a few kilometres north of the capital, Quito. Brazil has the longest stretch of Equator on land, running across the mouth of the Amazon. Indonesia's crossings are split between Sumatra, Borneo, Sulawesi and smaller islands, a reminder that an "equatorial country" can be an archipelago as much as a continent.</p>
+
+<h2>The Tropics of Cancer and Capricorn</h2>
+<p>The <strong>Tropic of Cancer</strong>, at about 23.4 degrees north, is the furthest north the Sun can be directly overhead at noon. That happens on the June solstice, around 21 June. The <strong>Tropic of Capricorn</strong>, at about 23.4 degrees south, is its southern twin, reached on the December solstice. Between them, every place gets the Sun straight overhead twice a year; outside them, it never happens at all.</p>
+<p>The names are astronomical leftovers. About 2,000 years ago the Sun stood in the constellation Cancer at the June solstice and in Capricornus at the December one. Because Earth's axis slowly wobbles, a motion called precession, those dates now fall when the Sun is in Taurus and Sagittarius, but the old names stuck.</p>
+<p>The Tropic of Cancer crosses Mexico, the Bahamas, the Sahara (through countries including Algeria, Libya and Egypt), Saudi Arabia, the United Arab Emirates, Oman, India, Bangladesh, Myanmar, China and Taiwan. The Tropic of Capricorn crosses Chile, Argentina, Paraguay and Brazil, where it passes close to São Paulo, then Namibia, Botswana, South Africa, Mozambique, Madagascar and <a href="/countries/australia">Australia</a>.</p>
+
+<h2>What "tropical" really means</h2>
+<p>"Tropical" conjures up rainforest and beaches, but the zone between the tropics contains far more variety. Climatologists using the widely adopted Köppen system define a tropical climate by temperature: every month averages at least 18°C. Within that, some places are wet all year, like much of the Congo Basin and Borneo, while others have sharp wet and dry seasons, like the savannas of East Africa or the monsoon lands of India.</p>
+<p>Look closely at the Tropic lines themselves and they run through some of the driest places on Earth: the Sahara, the Arabian Desert, the Kalahari margins, the Atacama and Australia's interior deserts. This is no coincidence. Warm, moist air rises near the Equator, dumps its rain there, then flows away towards higher latitudes and sinks at around 20 to 30 degrees, warming and drying as it descends. That sinking air suppresses clouds, which is why so many great deserts sit near the tropics rather than at the Equator. In much of the tropics people talk about the "rainy season" and "dry season" rather than summer and winter, because temperature changes little through the year.</p>
+
+<h2>The Arctic and Antarctic Circles</h2>
+<p>The <strong>Arctic Circle</strong>, at about 66.6 degrees north, is the southern limit of the area where, for at least one day a year, the Sun stays above the horizon for a full 24 hours and, for at least one day, it does not rise at all. Its position is simply 90 degrees minus the axial tilt. The <strong>Antarctic Circle</strong> is the same line in the south.</p>
+<p>The Arctic Circle passes through eight countries' territory: <a href="/countries/norway">Norway</a>, <a href="/countries/sweden">Sweden</a>, <a href="/countries/finland">Finland</a>, <a href="/countries/russia">Russia</a>, the <a href="/countries/united-states">United States</a> (Alaska), <a href="/countries/canada">Canada</a>, Greenland, which is part of the Kingdom of Denmark, and <a href="/countries/iceland">Iceland</a>, though there it clips only the small northern island of Grímsey; the Icelandic mainland lies just south. Russia has by far the longest stretch.</p>
+<p>The Antarctic Circle, by contrast, crosses no country at all, only the Southern Ocean and the edge of <a href="/continents/antarctica/">Antarctica</a>, where territorial claims are frozen under the Antarctic Treaty.</p>
+
+<h2>Midnight sun and polar night</h2>
+<p>Exactly on the Arctic Circle, the 24-hour day lasts roughly a single day around the June solstice in theory, though in practice the atmosphere bends sunlight enough that the midnight sun can be seen slightly south of the line and for a few days longer. The further north you go, the longer it lasts. In Tromsø in northern Norway, at nearly 70 degrees north, the Sun does not set from roughly mid-May to late July, and it does not rise from roughly late November to mid-January. At the North Pole there is one long day of about six months and one long night of the same length.</p>
+<p>Polar night is rarely pitch dark all day except near the poles. Close to the Arctic Circle, the Sun sits just below the horizon at midday, giving a few hours of blue twilight, which is also prime time for watching the northern lights.</p>
+
+<h2>Reversed seasons and the limits of latitude</h2>
+<p>Because the hemispheres take turns leaning towards the Sun, their seasons are opposite. When it is summer in Canada it is winter in Chile; Australians head to the beach in December and New Zealand's ski fields open in July. Distance from the Sun has almost nothing to do with it: Earth is actually closest to the Sun in early January, in the middle of the northern winter.</p>
+<p>Latitude is the strongest single control on climate, but not the only one. Altitude matters enormously: Quito sits almost on the Equator but, at about 2,850 metres, has spring-like temperatures all year, and snow lies on the Equator itself on the summit of Ecuador's Cayambe volcano. Ocean currents matter too. The warm North Atlantic Drift keeps the coast of Norway far milder than eastern Canada at the same latitude, while the cold Humboldt Current makes the coasts of Peru and northern Chile cool and extraordinarily dry. For a tour of the extremes, see our guide to the <a href="/guides/coldest-and-hottest-countries">coldest and hottest countries</a>, and for why these lines look stretched on some maps, read about <a href="/guides/map-projections-explained">map projections</a>.</p>
+
+<p>Think you can find all 13 Equator countries without a map? Put yourself to the test in the <a href="/game/map-quiz">map quiz</a>.</p>
+`
+  },
+
+  {
+    slug: "highest-mountain-on-every-continent",
+    title: "The highest mountain on every continent",
+    metaTitle: "The Highest Mountain on Every Continent",
+    description:
+      "From Everest to Kosciuszko: the highest peak on each continent, why Europe and Oceania have two answers, and how mountain heights are measured.",
+    updated: '6 December 2026',
+    summary:
+      "A guide to the Seven Summits, the arguments over Europe's and Oceania's highest peaks, how surveyors measure mountains, and why Everest is the highest but not the tallest.",
+    body: `
+<p>Ask which is the highest mountain in the world and almost everyone says Everest. Ask for the highest mountain in Europe or Australia and the room goes quiet, then splits into two camps. The list of the highest peak on each continent, known to climbers as the Seven Summits, looks like a simple fact sheet, but it hides arguments about where continents end, what counts as a mountain's height and why surveyors keep changing the numbers.</p>
+<p>This guide goes through each continent's high point, explains the two places where the list forks, and then looks at the bigger questions: how heights are measured, why "highest" is not the same as "tallest", and how these ranges were pushed up in the first place.</p>
+<h2>The seven summits, continent by continent</h2>
+<p>Heights below are rounded and given as the commonly accepted figures; different surveys disagree by a few metres for most of these peaks.</p>
+<ul>
+<li><strong>Asia: Mount Everest, about 8,849 m.</strong> It sits on the border between <a href="/countries/nepal">Nepal</a> and the Tibet region of China, in the Himalaya. Nepalis call it Sagarmatha and Tibetans Chomolungma.</li>
+<li><strong>South America: Aconcagua, about 6,961 m.</strong> It stands in the Andes in Mendoza province, <a href="/countries/argentina">Argentina</a>, close to the Chilean border. It is the highest mountain anywhere outside Asia.</li>
+<li><strong>North America: Denali, about 6,190 m.</strong> It is in the Alaska Range in <a href="/countries/united-states">the United States</a>. Its summit is lower than Aconcagua's, but it rises roughly 5,500 m above the surrounding lowland, a bigger visible rise than Everest makes above the already high Tibetan Plateau.</li>
+<li><strong>Africa: Kilimanjaro, about 5,895 m.</strong> This dormant volcano in northern <a href="/countries/tanzania">Tanzania</a> is the world's highest free-standing mountain, meaning it is not part of a range. Its highest point, Uhuru Peak, is on the Kibo cone.</li>
+<li><strong>Europe: Mount Elbrus, about 5,642 m</strong>, in the Caucasus in southern <a href="/countries/russia">Russia</a>, or Mont Blanc, about 4,806 m, on the French–Italian border in the Alps. More on that below.</li>
+<li><strong>Antarctica: Mount Vinson, about 4,892 m.</strong> It is in the Ellsworth Mountains, roughly 1,200 km from the South Pole. Because <a href="/continents/antarctica/">Antarctica</a> belongs to no single country, it is the only one of the seven not inside a state. It was first climbed only in 1966.</li>
+<li><strong>Australia/Oceania: Mount Kosciuszko, about 2,228 m</strong>, in New South Wales, Australia, or Puncak Jaya (also called Carstensz Pyramid), about 4,884 m, on the island of New Guinea in <a href="/countries/indonesia">Indonesia</a>.</li>
+</ul>
+<h2>Europe: Elbrus or Mont Blanc?</h2>
+<p>The disagreement over Europe has nothing to do with the mountains and everything to do with a line on a map. Europe and Asia share one landmass, so the boundary between them is a convention rather than a coastline. The most widely used version follows the Ural Mountains and Ural River, the Caspian Sea, and then the crest of the Greater Caucasus to the Black Sea.</p>
+<p>Elbrus lies just north of that crest, so on this definition it is in Europe and is the continent's highest peak by more than 800 m. An older convention drew the line further north, along the Kuma–Manych Depression, a low trough between the Caspian and the Sea of Azov. On that map the whole Caucasus is in Asia and Mont Blanc becomes Europe's highest mountain. Many people in Western Europe grew up with Mont Blanc as the answer, which is why the debate never quite goes away. Mont Blanc has its own small dispute: France and Italy have never fully agreed on where the border runs across the summit area. The wider question of how continents are defined is covered in our guide to <a href="/guides/how-many-continents-are-there">how many continents there are</a>.</p>
+<h2>Why Oceania has two lists</h2>
+<p>The Seven Summits idea was popularised by the American businessman Dick Bass, who completed his list in 1985. He took the continent to be mainland Australia, so his seventh peak was Kosciuszko, an easy walk in summer. The Italian mountaineer Reinhold Messner argued for a wider definition: the continental shelf that carries Australia also carries New Guinea, which was joined to Australia by dry land when sea levels were lower during the last ice age. On that view the highest point is Puncak Jaya, a serious rock climb in Indonesia's Papua region.</p>
+<p>Climbers now usually speak of the Bass list and the Messner list, and many ambitious ones climb both peaks to settle the matter. Neither is wrong; they answer slightly different questions about what "Australia" means.</p>
+<h2>How mountain heights are measured</h2>
+<p>A mountain's height is normally given above mean sea level. That sounds simple until you remember that sea level is not flat. Surveyors use a model of the geoid, an imaginary surface matching what the oceans would do under gravity alone if they extended under the continents, and that surface bulges and dips by tens of metres from place to place.</p>
+<p>In the nineteenth century, the Great Trigonometrical Survey of British India measured Everest (then "Peak XV") by sighting it with theodolites from stations on the plains of India, more than 150 km away, and calculating its height from angles. The result, announced in 1856, was 29,002 feet, about 8,840 m, remarkably close to modern figures. Today surveyors carry satellite navigation receivers to the summit, use ground-penetrating radar to find the depth of snow over rock, and combine both with local gravity measurements.</p>
+<p>Figures get revised for several reasons: better instruments, better geoid models, arguments over whether to count snow and ice, and real change. For decades the standard figure for Everest was 8,848 m, from an Indian survey in the 1950s. In 2005 China published a rock height of about 8,844 m, excluding the snow cap. In 2020 China and Nepal announced a joint result from separate summit surveys: 8,848.86 m, now usually rounded to 8,849 m, including snow. Mountains also move: the Himalaya are still being pushed up by a few millimetres a year, while erosion and earthquakes take height away. Mont Blanc's figure changes by a metre or two between surveys because its summit is an ice dome that grows and shrinks with the weather.</p>
+<h2>Highest, tallest and farthest from the centre of the Earth</h2>
+<p>Everest is the highest mountain, meaning its summit is the highest point above sea level. It is not the tallest. That title usually goes to Mauna Kea on Hawaii. Its summit is only about 4,207 m above sea level, but its base sits on the Pacific floor, and measured from there to the top it is generally put at a little over 10,000 m. The exact figure depends on where you decide the base is, because the volcano's weight has pressed the seabed down.</p>
+<p>A third contender is Chimborazo in <a href="/countries/ecuador">Ecuador</a>. At about 6,263 m it is not even the highest peak in the Andes, yet its summit is the point on the Earth's surface farthest from the planet's centre. The Earth is slightly fatter at the equator than at the poles, because its spin flings material outward, and the equatorial radius is about 21 km greater than the polar one. Chimborazo sits about one degree south of the equator, right on the bulge, while Everest is nearly 28 degrees north. The result is that Chimborazo's summit is roughly 2 km farther from the Earth's centre than Everest's.</p>
+<h2>How the great ranges were built</h2>
+<p>Most of the Seven Summits owe their height to the slow movement of tectonic plates. The Himalaya formed when the Indian plate, after drifting north for tens of millions of years, began colliding with Eurasia around 50 million years ago. Neither plate's continental crust sinks easily, so the rock crumpled and thickened instead, building both the Himalaya and the Tibetan Plateau. Marine fossils turn up high on Everest, from limestone that formed on an ancient sea floor.</p>
+<p>The Andes are a different kind of collision: the oceanic Nazca plate is sliding beneath South America, a process called subduction, which lifts the continent's edge and feeds a chain of volcanoes. The Caucasus are being squeezed by the northward push of the Arabian plate, and Elbrus itself is a volcano on top of that crumpled zone. Kilimanjaro has a different origin again. It grew from eruptions linked to the East African Rift, where the continent is slowly being pulled apart rather than pushed together.</p>
+<h2>Countries with surprisingly low high points</h2>
+<p>At the other end of the scale are countries whose highest ground barely rises above the tide. The <a href="/countries/maldives">Maldives</a>, a chain of coral atolls in the Indian Ocean, is usually described as the world's lowest country: its natural high point is only a few metres above sea level, with sources quoting figures between about 2 m and 5 m. Tuvalu in the Pacific is similar, at under 5 m. For both, rising sea levels are a direct national threat rather than an abstract one.</p>
+<p>Some richer, larger countries are flatter than you might expect. Qatar tops out at roughly 100 m and Denmark at about 170 m. The highest point of the European Netherlands is the Vaalserberg at about 322 m, though the country's true summit is Mount Scenery, roughly 887 m, on the Caribbean island of Saba. Singapore's Bukit Timah is about 164 m, lower than many of the city's skyscrapers.</p>
+<p>Ready to test whether you can place these peaks and their continents? Try the <a href="/game/continent-quiz">Continent Quiz</a> and see how many countries you can match to the right part of the world.</p>
+`
+  },
+
+  {
+    slug: "deserts-of-the-world",
+    title: "Deserts of the world: what makes a place a desert",
+    metaTitle: "Deserts of the World: Types, Causes and Facts",
+    description:
+      "Deserts are defined by dryness, not heat. Learn why Antarctica is the largest, what causes deserts, and how the Sahara was once green.",
+    updated: '6 December 2026',
+    summary:
+      "Why deserts are defined by rainfall rather than heat, the four main causes of dryness, the reality of the Sahara and Atacama, how people find water, and the era of the Green Sahara.",
+    body: `
+<p>Picture a desert and you probably see orange dunes, a camel and a sun that never lets up. That image fits a small part of the Sahara and very little else. Scientists define deserts by how little water falls on them, not by how hot they are, and on that definition the largest deserts on Earth are covered in ice.</p>
+<p>This guide explains what makes a desert, the four main reasons some places stay so dry, what the Sahara and the Atacama are really like, how people have managed to live in deserts for thousands of years, and why parts of today's driest land were once covered in lakes and grassland.</p>
+<h2>What counts as a desert</h2>
+<p>The usual rule of thumb is that a desert receives less than about 250 mm of precipitation a year. For comparison, London gets roughly 600 mm. Many geographers prefer a slightly fuller definition: a desert is a place where far more water could evaporate than actually falls, so the ground is dry most of the time and plant cover is sparse. Areas that are dry but less extreme, with perhaps 250 to 500 mm a year, are called semi-arid.</p>
+<p>Temperature plays no part in the definition. That is why the interior of <a href="/continents/antarctica/">Antarctica</a>, which gets only a few tens of millimetres of snow a year in many places, is the largest desert in the world at about 14 million square kilometres. The Arctic is usually ranked second, though estimates of its size vary because its boundary is drawn in different ways. The Sahara, at roughly 9 million square kilometres, is the largest hot desert and third overall.</p>
+<p>What deserts share is dry air and few clouds. Without clouds or moisture to hold heat, temperatures swing hard between day and night. In the Sahara, a day above 40°C can be followed by a night that drops below 10°C, and the Gobi regularly falls below −30°C in winter. Our guide to the <a href="/guides/coldest-and-hottest-countries">coldest and hottest countries</a> looks at those extremes.</p>
+<h2>Why some places are so dry</h2>
+<p>Deserts form for a handful of reasons, and many are dry for more than one at once.</p>
+<ul>
+<li><strong>Subtropical high pressure.</strong> Near the equator, warm moist air rises, cools and drops heavy rain. That air then spreads towards the poles and sinks again at around 20 to 30 degrees north and south. Sinking air warms and dries out, suppressing clouds. This belt produces the Sahara, the Arabian Desert, the Kalahari and the deserts of central Australia.</li>
+<li><strong>Rain shadows.</strong> When moist wind meets a mountain range, it rises, cools and drops its rain on the windward slopes. By the time it descends the far side it is dry. The Patagonian Desert in Argentina lies in the shadow of the Andes, which block the westerly winds from the Pacific. The Himalaya and Tibetan Plateau help keep monsoon moisture away from the Gobi, and the Andes also cut the Atacama off from the moist air of the Amazon basin.</li>
+<li><strong>Cold coastal currents.</strong> Along some western coasts, cold ocean currents chill the air above them. Cool air near the surface with warmer air above makes the atmosphere very stable, so moist air cannot rise to form rain clouds. The result is fog without rain. The Humboldt Current does this for the Atacama, and the Benguela Current for the Namib in <a href="/countries/namibia">Namibia</a>, where some beetles survive by collecting fog droplets on their backs.</li>
+<li><strong>Distance from the sea.</strong> Air that has crossed thousands of kilometres of land has usually lost its moisture. The Gobi in <a href="/countries/mongolia">Mongolia</a> and northern China, and the Taklamakan in China's Tarim Basin, are about as far from an ocean as anywhere on Earth, and they are hemmed in by mountains as well.</li>
+</ul>
+<h2>The Sahara: bigger and rockier than you think</h2>
+<p>The Sahara stretches about 4,800 km from the Atlantic to the Red Sea and covers an area roughly the size of the United States or China. It takes in large parts of <a href="/countries/algeria">Algeria</a>, Chad, <a href="/countries/egypt">Egypt</a>, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia and the disputed territory of Western Sahara. Algeria, Africa's largest country by area, is more than four-fifths desert.</p>
+<p>Despite the postcards, sand seas, called ergs, make up only around a fifth to a quarter of the Sahara. Most of it is hamada, bare rocky plateaus swept clean by wind, and reg, wide plains of gravel. It also has real mountains: the Tibesti massif in Chad reaches about 3,400 m at Emi Koussi, high enough to see occasional snow. The Nile is the only river that crosses the whole desert, which is why almost all of Egypt's people live in a narrow green strip along it and in its delta. More on the continent's landscapes is on our <a href="/continents/africa/">Africa page</a>.</p>
+<h2>The Atacama: one of the driest places on Earth</h2>
+<p>The Atacama runs for about 1,000 km along the Pacific coast of northern <a href="/countries/chile">Chile</a>, with fringes in Peru. It is the clearest example of several causes stacking up: the subtropical high sits overhead, the cold Humboldt Current runs offshore, a coastal range blocks sea air, and the Andes block moisture from the east.</p>
+<p>Some weather stations in the region record average rainfall of only a millimetre or two a year, and there are reports of places that went years without measurable rain, although long records are patchy and figures differ between sources. Parts of the central Atacama are so dry that soils there contain very little detectable life, which is one reason NASA and other space agencies have tested Mars equipment there. The dry, thin, cloudless air also makes the Atacama one of the best places in the world for astronomy, and several major observatories are built on its high plateaus. Yet when rare heavy rain does fall, usually in El Niño years, dormant seeds can carpet parts of the southern Atacama in flowers within weeks.</p>
+<h2>How people live in deserts</h2>
+<p>Water in deserts is rarely absent altogether; it is usually hidden underground. Oases form where groundwater reaches the surface through springs or shallow wells, often where faults or low ground bring the water table close to the top. Siwa in western Egypt, with its date palms and olive groves, has supported people for thousands of years.</p>
+<p>One of the cleverest desert technologies is the qanat, developed in what is now <a href="/countries/iran">Iran</a> more than 2,500 years ago. A qanat is a gently sloping tunnel dug from an aquifer at the foot of the hills out to fields and villages, so water flows by gravity without pumps and loses little to evaporation along the way. The same idea spread across the Middle East and North Africa under different names. In <a href="/countries/oman">Oman</a> these channels are called aflaj (singular falaj), and several are listed by UNESCO as World Heritage.</p>
+<p>Modern desert societies lean on deeper groundwater and the sea. Libya pipes ancient groundwater from aquifers beneath the Sahara to its coastal cities, water that fell as rain thousands of years ago and is not being replaced at anything like the rate it is pumped. Saudi Arabia drained much of its own fossil groundwater growing wheat in the late twentieth century before scaling the programme back. Gulf countries now rely heavily on desalination, removing salt from seawater using large amounts of energy, and <a href="/countries/israel">Israel</a> gets much of its drinking water the same way. Traditional ways of life persist too: herders such as the Tuareg and Bedouin move with their animals between seasonal pastures and wells.</p>
+<h2>When the Sahara was green</h2>
+<p>Deserts are not permanent. Between roughly 11,000 and 5,000 years ago, during what scientists call the African Humid Period, much of the Sahara was savannah dotted with lakes. Small, regular changes in the tilt and wobble of the Earth's orbit made summer sunshine in the northern hemisphere stronger, which pulled the West African monsoon much further north. Lake Chad, now a fraction of its former size, swelled into a vast inland sea often called Mega-Chad.</p>
+<p>The evidence is everywhere once you look. Rock art in the Tassili n'Ajjer mountains of southern Algeria shows herds of cattle, giraffes and people swimming. Fishing harpoons and hippo bones turn up in places that now get almost no rain. The drying came as the orbital pattern shifted back, and researchers still debate whether it happened abruptly, within a few centuries, or gradually and at different times in different regions. Either way, it pushed people towards the Nile and helped set the stage for ancient Egypt.</p>
+<p>Think you can find the Sahara's countries without the labels? Try the <a href="/game/map-quiz">Map Quiz</a> and see how quickly you can locate the desert nations of Africa and beyond.</p>
+`
+  },
+
+  {
+    slug: "europes-microstates",
+    title: "Europe's microstates and how they survived",
+    metaTitle: "Europe's Microstates: How They Survived",
+    description:
+      "How Vatican City, Monaco, San Marino, Liechtenstein and Andorra survived as independent states, why Malta joins them, and how they work today.",
+    updated: '6 December 2026',
+    summary:
+      "Europe absorbed hundreds of small territories, but a handful survived. Here is how each microstate stayed independent and how they manage defence, currency and trade today.",
+    body: `
+<p>Look at a political map of Europe and most of the continent is carved into large blocks: France, Spain, Germany, Poland. Then there are the specks. <a href="/countries/vatican-city">Vatican City</a> is smaller than many city parks, <a href="/countries/monaco">Monaco</a> would fit inside a large airport, and <a href="/countries/san-marino">San Marino</a>, <a href="/countries/liechtenstein">Liechtenstein</a> and <a href="/countries/andorra">Andorra</a> are each a fraction of the size of an average English county. Europe spent centuries swallowing up small territories, from the hundreds of German principalities to the duchies and city-states of Italy. So why did these few survive?</p>
+<p>The short answer is that each one found a mechanism that made it more useful, or more awkward to remove, than to absorb. The details differ, and they explain why these places still work the way they do.</p>
+
+<h2>What counts as a microstate?</h2>
+<p>There is no official definition. Some researchers use a population threshold, often under about one million or 1.5 million people; others combine population with land area. In Europe the term usually means the five tiny states above, and often <a href="/countries/malta">Malta</a> as well.</p>
+<p>Malta is the interesting case. It covers about 316 square kilometres and has roughly half a million people, which makes it many times larger and more populous than Monaco or San Marino. It also had a completely different path: it became independent from Britain in 1964, a republic in 1974, and a full EU member in 2004. It gets grouped with the microstates because it is the smallest EU country by both area and population, and because it shares some of their traits, such as an outsized dependence on tourism and financial services. Luxembourg is the borderline case on the other side: at about 2,590 square kilometres and roughly 660,000 people it is small, but it was a founding member of the European communities in the 1950s and runs a full state apparatus, so most writers leave it out. You can compare all of them on our <a href="/lists/smallest-countries">list of the smallest countries</a>.</p>
+
+<h2>Vatican City: a state built to protect a church</h2>
+<p>For more than a thousand years the popes ruled the Papal States, a band of territory across central Italy. Italian unification destroyed that. Most of the Papal States were absorbed in 1860, and in 1870 Italian troops entered Rome itself. The pope refused to accept the loss and stayed inside the Vatican, and for nearly six decades the dispute, known as the Roman Question, went unresolved.</p>
+<p>It was settled by the Lateran Treaty of 1929 between the Holy See and the Kingdom of Italy. Italy recognised the Holy See's sovereignty over a territory of about 44 hectares, and the Holy See gave up its claim to the former Papal States. The mechanism of survival here is unique: the state exists so that the head of the Catholic Church is not the subject of any other government. Strictly, the sovereign entity in international law is the Holy See, and Vatican City is its territory. The population is in the hundreds, most of them clergy, Swiss Guards and staff, and the Holy See sits at the UN as a permanent observer rather than a member.</p>
+
+<h2>Monaco: a family business that made a deal</h2>
+<p>Monaco's story begins in 1297, when, according to tradition, François Grimaldi took the fortress on the Rock disguised as a friar. The Grimaldi family held on for centuries by placing themselves under the protection of larger powers, first Spain and then, from 1641, France. Revolutionary France annexed the territory in 1793, and after 1815 it became a protectorate of the Kingdom of Sardinia.</p>
+<p>The decisive moment came in 1861. The towns of Menton and Roquebrune, which made up the great majority of Monaco's land, had broken away in 1848. Under the Franco-Monegasque Treaty, Monaco gave up its claim to them in return for a payment of four million francs and French recognition of its independence. Left with a sliver of coast and almost no farmland, the prince backed a new industry: gambling. The casino at Monte Carlo, named in 1866, and the railway from Paris turned the principality into a resort. Later treaties, in 1918 and a revised one in 2002, tied Monaco closely to France, which is responsible for its defence. Monaco joined the UN in 1993 and is one of the most densely populated countries on Earth.</p>
+
+<h2>San Marino: survival by being harmless</h2>
+<p>San Marino's founding story says that a Christian stonemason named Marinus took refuge on Monte Titano in 301 AD. That date is tradition rather than documented history, but the community on the mountain is genuinely old, and San Marino claims to be the world's oldest surviving republic. Its statutes from 1600 are often described as one of the oldest written constitutions still in force.</p>
+<p>Its survival owes a lot to tact. When Napoleon offered to enlarge it in 1797, it politely declined, reasoning that a bigger San Marino would attract more attention. During Italian unification it gave shelter to Giuseppe Garibaldi and his followers when they were retreating in 1849, and the goodwill paid off: the new Kingdom of Italy signed a treaty of friendship with it in 1862 rather than annexing it. Today it is governed by two Captains Regent who serve six-month terms, a direct echo of the medieval Italian republics.</p>
+
+<h2>Liechtenstein: a title that outlived its empire</h2>
+<p>Liechtenstein exists because a wealthy Austrian noble family wanted a seat in the Imperial Diet of the Holy Roman Empire. To get one, they needed land held directly from the emperor. They bought the Lordship of Schellenberg in 1699 and the County of Vaduz in 1712, and in 1719 Emperor Charles VI united the two as the Principality of Liechtenstein. Unusually, the country is named after the family, not the other way round, and for more than two centuries the princes lived mostly in Vienna.</p>
+<p>Sovereignty arrived almost by accident. In 1806 Napoleon included Liechtenstein in his Confederation of the Rhine, and when the Holy Roman Empire dissolved that year, the principality was left as an independent state. It abolished its army in 1868. After the First World War it turned away from Austria and towards Switzerland, signing a customs treaty in 1923 and adopting the Swiss franc. It is one of only two doubly landlocked countries in the world, a quirk explained in our guide to <a href="/guides/landlocked-countries">landlocked countries</a>.</p>
+
+<h2>Andorra: two princes, neither of them local</h2>
+<p>Andorra sits high in the Pyrenees between France and Spain. Legend credits Charlemagne with its founding, but its constitutional basis is a pair of agreements, called paréages, signed in 1278 and 1288 to end a dispute between the Bishop of Urgell and the Count of Foix. They agreed to share sovereignty. The count's rights passed by inheritance to the kings of Navarre and then to the kings of France, and after the monarchy ended they passed to the French head of state.</p>
+<p>So Andorra still has two co-princes: the Bishop of Urgell, in Catalonia, and the President of France. Neither is Andorran. The arrangement balanced two powerful neighbours against each other, which is why neither ever absorbed the valleys. A 1993 constitution turned Andorra into a parliamentary co-principality with the co-princes in a largely formal role, and it joined the UN the same year. Its economy rests on skiing, duty-free shopping and, historically, banking.</p>
+
+<h2>How they function today</h2>
+<p>All five tiny states outsource the things that are expensive to do alone:</p>
+<ul>
+<li><strong>Defence.</strong> None has a conventional army. France is responsible for Monaco's defence, Italy in practice protects the Vatican and San Marino, and Spain and France share responsibility for Andorra. The Swiss Guard and San Marino's small corps are ceremonial or protective forces, not armies.</li>
+<li><strong>Currency.</strong> Vatican City, Monaco, San Marino and Andorra use the euro through formal agreements with the EU and may mint limited numbers of their own euro coins, which collectors prize. Liechtenstein uses the Swiss franc.</li>
+<li><strong>Customs.</strong> Monaco is part of the EU customs territory through France; San Marino and Andorra have customs unions with the EU; Liechtenstein shares a customs area with Switzerland.</li>
+<li><strong>Income.</strong> Tourism, finance, low taxes, stamps and coins, and in Monaco's case the casino and property, fund states with no room for heavy industry or large-scale farming.</li>
+</ul>
+<p>Malta is the only full EU member in the group, and it adopted the euro in 2008. Liechtenstein participates in the EU single market through the European Economic Area and is in the Schengen area. The others sit outside the EU, and Andorra, Monaco and San Marino have spent years negotiating closer association agreements. For more on these monetary arrangements, see our guide to <a href="/guides/currencies-of-the-world">currencies of the world</a>.</p>
+
+<h2>What they share with small states elsewhere</h2>
+<p>Europe's microstates are not alone. In the Pacific, <a href="/countries/nauru">Nauru</a> and Tuvalu both use the Australian dollar rather than issuing their own currency, and Tuvalu has earned significant income by licensing its internet domain, .tv. Palau, the Marshall Islands and the Federated States of Micronesia use the US dollar and rely on the United States for defence under compacts of free association. The pattern is the same as in Europe: a small state keeps its flag, its seat at international tables and control over its own laws, while borrowing a currency and a security guarantee from a larger neighbour.</p>
+<p>The other shared lesson: survival rarely came from strength, but from a well-timed treaty, a useful role or a neighbour who found the status quo convenient.</p>
+
+<p>Think you can spot these tiny countries without a label? Try the <a href="/game/map-quiz">map quiz</a>, or test yourself on their flags, from Monaco's red and white to Andorra's coat of arms, in the <a href="/game/flag-quiz">flag quiz</a>.</p>
+`
+  },
+
+  {
+    slug: "where-country-names-come-from",
+    title: "Where country names come from",
+    metaTitle: "Where Country Names Come From",
+    description:
+      "Country names come from peoples, rivers, mountains, compass directions, saints and rulers. Here are the main patterns, with the uncertain cases flagged.",
+    updated: '6 December 2026',
+    summary:
+      "From the Franks to the River Niger, most country names follow a few patterns. This guide explains them with clear examples and flags the etymologies that are still disputed.",
+    body: `
+<p>Most of us learn country names as arbitrary labels, but almost every one of them encodes something: a tribe that once lived there, a river, a mountain, a direction on a compass, a saint or a conqueror. Once you know the main patterns, unfamiliar names start to make sense, and they become much easier to remember on a quiz.</p>
+<p>A word of caution first. Etymology is a field full of attractive stories that turn out to be guesses. Some country names have clear, documented origins; others have several competing explanations. This guide tries to be clear about which is which.</p>
+
+<h2>Named after a people</h2>
+<p>The most common pattern is a country named after the group that lived there or conquered it. <a href="/countries/france">France</a> comes from the Franks, a Germanic people who took over much of Roman Gaul from the fifth century; their kingdom became Francia, and the name stuck to the land. England is the "land of the Angles", one of the Germanic groups that settled Britain after Roman rule ended, and who are thought to have come from Angeln, in what is now northern Germany.</p>
+<p><a href="/countries/thailand">Thailand</a> means "land of the Thai". The country was known internationally as Siam until 1939, when the government adopted the new name; it reverted briefly after the Second World War and was changed back in 1949. You will often read that "Thai" means "free", making Thailand the "land of the free". That interpretation is popular in Thailand itself, but linguists debate whether it is the original meaning of the ethnic name.</p>
+<p>Germany shows how one country can carry several people-based names at once. English uses the Latin Germania, whose origin is uncertain. French calls it Allemagne, after the Alemanni, one specific Germanic confederation. The German name Deutschland comes from an old word meaning roughly "of the people", used for the common language as opposed to Latin.</p>
+
+<h2>Named after the landscape</h2>
+<p>Many names describe a physical feature, sometimes accurately and sometimes optimistically.</p>
+<ul>
+<li><strong><a href="/countries/argentina">Argentina</a></strong> comes from the Latin <em>argentum</em>, silver. Spanish explorers called the great estuary the Río de la Plata, "river of silver", in the hope that it led to silver mines. The mines never appeared in that region, but a poetic Latinised name, Argentina, caught on and became official in the nineteenth century.</li>
+<li><strong>Montenegro</strong> means "black mountain" in Venetian Italian, and the local name, Crna Gora, means the same thing. It is usually linked to the dark, forested slopes of Mount Lovćen.</li>
+<li><strong>Iceland</strong> is literally "ice land". A medieval Icelandic source, the Book of Settlements, says an early Norse visitor gave it the name after seeing a fjord full of drift ice.</li>
+<li><strong><a href="/countries/netherlands">The Netherlands</a></strong> means "the low lands", which is no exaggeration: roughly a quarter of the country lies below sea level. Holland, often used for the whole country, properly refers to just two of its provinces.</li>
+<li><strong>Ecuador</strong> is simply Spanish for "equator", which runs through the country just north of Quito.</li>
+</ul>
+<p>Rivers are a rich source too. Niger and <a href="/countries/nigeria">Nigeria</a> both take their names from the River Niger. The name Nigeria is documented: it was coined in 1897 by the British journalist Flora Shaw, writing in The Times. The origin of the river's own name is much less certain. It is often linked to a Tuareg phrase meaning something like "river of rivers", and it may have been reshaped by resemblance to the Latin <em>niger</em>, black, but no explanation is settled.</p>
+
+<h2>Named after a person</h2>
+<p>A smaller group of countries is named after an individual, usually a liberator, explorer or ruler.</p>
+<p><a href="/countries/bolivia">Bolivia</a> honours Simón Bolívar, who led much of South America's independence struggle against Spain; when the country declared independence in 1825 it was first called the Republic of Bolívar. Colombia is named after Christopher Columbus. The name was used by the independence leader Francisco de Miranda for the Americas as a whole, then adopted for Gran Colombia in 1819, and survives in the modern Republic of Colombia.</p>
+<p><a href="/countries/philippines">The Philippines</a> were named in the 1540s by the Spanish explorer Ruy López de Villalobos, who called some of the islands Las Islas Filipinas after Prince Philip of Spain, later King Philip II. The name eventually spread to the whole archipelago. Saudi Arabia is named after its ruling dynasty, the House of Saud; the kingdom took that name in 1932. Liechtenstein belongs here too, since it is named after the noble family that bought the land in the early eighteenth century.</p>
+
+<h2>Named after a direction or position</h2>
+<p>Some names say where a place is relative to someone else, which tells you who was doing the naming.</p>
+<p><a href="/countries/australia">Australia</a> comes from the Latin <em>Terra Australis</em>, "southern land", a continent that European geographers imagined long before anyone had mapped it. The navigator Matthew Flinders promoted the shorter name in the early nineteenth century, and it came into official use in the following decades. Austria sounds similar but has a separate origin: its German name, Österreich, means "eastern realm", recorded in an early form, Ostarrîchi, in a document from 996. It was the eastern frontier of the Germanic lands.</p>
+<p><a href="/countries/japan">Japan</a> calls itself Nihon or Nippon, written with characters meaning "origin of the sun", a name that makes sense when viewed from China, to the west. The English word "Japan" probably reached Europe through Portuguese and Malay traders from a Chinese pronunciation of the same characters, although the exact route is debated. Timor-Leste is a doubled example: Timor comes from a Malay word for "east", and Leste is Portuguese for "east".</p>
+
+<h2>Named after religious figures</h2>
+<p>Spanish and Portuguese explorers often named places after Christian figures or the feast day on which they arrived. El Salvador means "the Saviour", referring to Jesus. Dominica was named by Columbus in 1493 because he sighted it on a Sunday, <em>domingo</em> in Spanish, from the Latin for "the Lord's day".</p>
+<p>The Dominican Republic sounds like a twin, but its name comes from its capital, Santo Domingo. The city is usually said to be named after Saint Dominic, founder of the Dominican order, though some accounts connect it to the Sunday on which it was founded or to Columbus's father, Domenico. This is one of those cases where several explanations circulate and none can be proved.</p>
+
+<h2>Names that remain uncertain</h2>
+<p>A few very familiar names have no agreed origin, and it is better to admit that than to repeat a confident-sounding story.</p>
+<ul>
+<li><strong>Spain</strong> comes from the Roman name Hispania, but where Hispania came from is disputed. A popular theory derives it from a Phoenician phrase sometimes translated as "land of rabbits" or "land of hyraxes". It is repeated widely, but it remains a hypothesis, and other derivations have been proposed.</li>
+<li><strong>Brazil</strong>, by contrast, is well established. It is named after brazilwood, a tree that yielded a valuable red dye and was Portugal's first major export from the region. The word is related to <em>brasa</em>, a glowing ember, because of the wood's colour.</li>
+<li><strong><a href="/countries/canada">Canada</a></strong> is generally traced to an Iroquoian word, <em>kanata</em>, meaning "village" or "settlement". Jacques Cartier recorded it in the 1530s when local guides used it for the area around what is now Quebec City. This is the accepted explanation, though it rests on Cartier's account; an older story that it came from Spanish <em>acá nada</em>, "nothing here", is now regarded as folklore.</li>
+<li><strong>Venezuela</strong> is usually said to mean "little Venice", after stilt houses on Lake Maracaibo seen by an expedition in 1499. One early Spanish writer instead claimed it came from a local place name. The "little Venice" version is the more common, but both have defenders.</li>
+</ul>
+
+<h2>Names that changed</h2>
+<p>Many countries have replaced colonial or outdated names, often reaching back to older history. The Gold Coast became Ghana at independence in 1957, borrowing the name of a medieval West African empire that actually lay to the north-west of the modern state. Zimbabwe took its name in 1980 from Great Zimbabwe, the stone city built by the ancestors of the Shona. Ceylon became Sri Lanka in 1972, Burma became Myanmar in 1989, and Swaziland became Eswatini in 2018. Others changed for diplomatic or practical reasons: Czechia was adopted as a short form in 2016, Türkiye asked the UN to use that spelling in 2022, and North Macedonia added "North" in 2019 to settle a long dispute with Greece. The full stories are in our post on <a href="/blog/countries-that-changed-their-names">countries that changed their names</a>.</p>
+
+<p>Knowing where a name comes from is one of the easiest ways to fix a country in your memory. Put it to work in the <a href="/game/country-quiz">country quiz</a>, or see how many you can name from memory.</p>
+`
   }
+
 ];

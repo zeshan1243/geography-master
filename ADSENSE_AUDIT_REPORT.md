@@ -170,3 +170,24 @@ Both are fixed. The rest of the site is technically sound (no broken links, corr
 
 **Before this audit:** not reviewable — AdSense code absent, another network active, privacy policy non-compliant.
 **After deployment + manual steps 1–5:** technically ready and policy-consistent, with good editorial content in the guides, blog and lists. With the per-country paragraphs in place, no specific content weakness identified in this audit remains unaddressed. Remaining uncertainty is mainly the domain's age and Google's own judgement of interactive pages.
+
+---
+
+## 9. Round 2 — after the second rejection (27 November 2026)
+
+AdSense rejected the site again for **"Low value content"** on 27 Nov 2026. The reviewer saw the improved site (country paragraphs were live from 17 Nov, commit `8a58223`), so the remaining issue is site-level rather than any single thin page.
+
+**Diagnosis (assessment, not confirmed by Google):** of 306 sitemap URLs, 196 (64%) are data-template country pages, 39 are interactive games, 24 are short compare pages, and only 29 (9%) are long-form editorial. Pages had no real images, the About page names no person, and the domain is ~5 months old with likely little traffic.
+
+**Changes made (6 Dec 2026):**
+
+| Change | Files | Detail |
+|---|---|---|
+| Location map on every country page | `tools/lib/locatormap.js` (new), `tools/lib/mapgeo.js`, `tools/lib/pages.js`, `css/main.css` | Build-time inline SVG cropped from `assets/world.svg`: the country highlighted with its neighbours, simplified (Douglas–Peucker) to ~9 KB median per page; ring marker for microstates; framing adapts to country size and island groups; light/dark colour tokens; accessible `<title>`. All 195 pages; enforced by a new check in `tools/check.js`. |
+| 8 new long-form guides (~1,430–1,800 words each) | `tools/lib/articles.js` | How to learn world capitals; longest rivers; tectonic plates and the Ring of Fire; Equator, tropics and polar circles; highest mountain on every continent; deserts of the world; Europe's microstates; where country names come from. Each reviewed for accuracy; two errors corrected before merge (El Salvador vs Wales size; Tropic of Cancer country list). Guides: 14 → 22 (≈25,400 words). |
+
+**Not done — needs the owner:**
+- **About page with a real person** (name or pen name, background, why the site exists, data sources). Requires details only the owner can provide.
+- **Temporarily excluding the 24 compare pages from crawl** (`noindex` + `robots.txt` + sitemap removal). Prepared but not applied, pending explicit approval, because it hides pages from search.
+- **Search Console check:** Indexing → Pages — compare "Indexed" with "Crawled/Discovered – currently not indexed".
+- **Wait 3–4 weeks** after deploying before requesting review again.

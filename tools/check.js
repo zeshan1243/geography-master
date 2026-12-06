@@ -188,6 +188,18 @@ function checkMapCoverage() {
     }
   }
   console.log(`  ${shape} countries usable as shapes, ${locate} on the map (of 195)`);
+
+  // Every country page carries a locator map with the country highlighted.
+  let maps = 0;
+  for (const c of countries) {
+    const file = join(OUT, 'countries', `${slugify(c.name)}.html`);
+    if (!existsSync(file)) continue;
+    const html = readFileSync(file, 'utf8');
+    const ok1 = /<figure class="locator-map">[\s\S]*?<path class="lm-target" d="M/.test(html);
+    ok(ok1, `${c.name}: country page has no locator map`);
+    if (ok1) maps += 1;
+  }
+  console.log(`  ${maps} country pages with a locator map`);
 }
 
 /* --- 2. The quiz engine -------------------------------------------------- */
